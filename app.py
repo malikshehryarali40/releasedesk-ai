@@ -12,6 +12,8 @@ st.markdown("""
 [data-testid="stSidebar"]{background:#102940}
 [data-testid="stSidebar"] *{color:#eef6fc!important}
 [data-testid="stSidebar"] a{color:#7bdfc7!important}
+[data-testid="stSidebar"] button,[data-testid="stSidebar"] [data-testid="stLinkButton"] a{background:#1d4056!important;border:1px solid #416478!important;color:#effbf8!important}
+[data-testid="stSidebar"] button:hover,[data-testid="stSidebar"] [data-testid="stLinkButton"] a:hover{background:#29566b!important}
 .rd-brand{font-size:22px;letter-spacing:-.7px;font-weight:800;line-height:1.2;margin-bottom:10px}
 .rd-label{font-size:10px;letter-spacing:2px;color:#9ac9c7!important;text-transform:uppercase;font-weight:700}
 .rd-hero{background:linear-gradient(115deg,#102e49 4%,#164f50 100%);padding:34px 36px 31px;color:#f2fff9;border-radius:19px;box-shadow:0 13px 25px #13294014;position:relative;overflow:hidden}

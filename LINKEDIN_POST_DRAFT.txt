@@ -1,17 +1,18 @@
-Draft — personalize with your own experience, real deployment links and actual screenshot before posting.
+Draft for Shehryar Ali — review before posting.
 
-Introducing ReleaseDesk AI, a small knowledge assistant for software-delivery teams. Finding the right release, incident or security policy during a busy deployment can take time. This prototype helps engineers search an indexed policy library and inspect the exact evidence behind an answer.
+Introducing ReleaseDesk AI: a small AI-powered policy assistant for engineering teams.
 
-The workflow splits Markdown documents into sections, fits TF-IDF vectors, ranks them using cosine similarity, and extracts a grounded answer. When evidence is weak, the system abstains instead of inventing a policy. Optional Gemini synthesis can be enabled on the backend.
+Release procedures, incident escalations and security policies can be hard to find during a busy deployment. ReleaseDesk searches a fictional software-house policy knowledge base and returns a grounded answer with the matching source passages.
 
-Tech stack: Python, FastAPI, Pydantic, HTML, CSS, JavaScript, pytest, Postman collection, Railway and Vercel (deployment target).
+Technical stack: Python, FastAPI, Pydantic, TF-IDF vector retrieval, Streamlit, pytest, Railway and GitHub.
 
-Local tests: 24 automated tests passed; 23/24 authored benchmark questions matched the expected source or abstention. The corpus is fictional. The result is a small technical benchmark, not production accuracy.
+The backend is deployed separately on Railway, and the Streamlit frontend sends real HTTPS requests to it. The demo uses a keyless extractive answer engine; an optional Gemini synthesis mode is available for local use.
 
-What I learned: [insert one honest observation from your own testing / deployment].
-Demo: [verified live frontend link]
-API: [verified Railway /docs link]
-Code: https://github.com/malikshehryarali40/releasedesk-ai
+Evaluation: 24/24 automated API tests passed, 23/24 authored retrieval benchmark cases matched the expected source or abstention, and 7/7 live API checks passed. This is a small prototype using fictional policy documents, not production accuracy.
 
-Built during the AI Engineering Bootcamp at @atomcamp.
-#FastAPI #RAG #Python #AIEngineering #SoftwareEngineering
+Live demo: https://releasedesk-ai.streamlit.app/
+API docs: https://releasedesk-ai-production.up.railway.app/docs
+Source code: https://github.com/malikshehryarali40/releasedesk-ai
+
+Built as part of my AI Engineering Bootcamp, with AI-assisted development.
+#FastAPI #Streamlit #RAG #Python #AIEngineering #SoftwareEngineering
