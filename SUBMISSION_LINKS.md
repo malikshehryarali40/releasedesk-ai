@@ -5,7 +5,7 @@ Student: Shehryar Ali
 - [x] Live backend /docs: https://releasedesk-ai-production.up.railway.app/docs (7/7 HTTPS checks passed)
 - [x] Live frontend (Streamlit, Option B): https://releasedesk-ai.streamlit.app/ (live question and source evidence verified)
 - [ ] LinkedIn post URL: pending student review and publication (draft included)
-- [ ] Optional: screenshot of Postman collection run against deployed Railway URL (not yet run)
+- [x] Optional collection execution: Newman (Postman CLI) against Railway — 6/6 requests and assertions passed. CLI output and report are included. The Postman desktop screenshot is not provided.
 - [x] Local backend implementation and 24 automated API tests
 - [x] Authored 24-case retrieval/abstention benchmark (23/24)
 - [x] Source code, sample policies, README and Postman collection
