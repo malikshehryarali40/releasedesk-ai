@@ -1,0 +1,1 @@
+Local automated browser test could not start: Chromium executable missing; download blocked by HTTP 403. API and frontend source are verified separately; no browser screenshot yet.

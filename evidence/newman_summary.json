@@ -1,0 +1,120 @@
+{
+  "runner": "Newman 6.2.3 (Postman collection CLI)",
+  "base_url": "https://releasedesk-ai-production.up.railway.app",
+  "stats": {
+    "iterations": {
+      "total": 1,
+      "pending": 0,
+      "failed": 0
+    },
+    "items": {
+      "total": 6,
+      "pending": 0,
+      "failed": 0
+    },
+    "scripts": {
+      "total": 6,
+      "pending": 0,
+      "failed": 0
+    },
+    "prerequests": {
+      "total": 6,
+      "pending": 0,
+      "failed": 0
+    },
+    "requests": {
+      "total": 6,
+      "pending": 0,
+      "failed": 0
+    },
+    "tests": {
+      "total": 6,
+      "pending": 0,
+      "failed": 0
+    },
+    "assertions": {
+      "total": 6,
+      "pending": 0,
+      "failed": 0
+    },
+    "testScripts": {
+      "total": 6,
+      "pending": 0,
+      "failed": 0
+    },
+    "prerequestScripts": {
+      "total": 0,
+      "pending": 0,
+      "failed": 0
+    }
+  },
+  "failures": 0,
+  "requests": [
+    {
+      "name": "Health",
+      "status": 200,
+      "responseTime_ms": 2062,
+      "assertions": [
+        {
+          "name": "Status 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Documents",
+      "status": 200,
+      "responseTime_ms": 2550,
+      "assertions": [
+        {
+          "name": "Status 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Ask rollback",
+      "status": 200,
+      "responseTime_ms": 1845,
+      "assertions": [
+        {
+          "name": "Status 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Ask unsupported",
+      "status": 200,
+      "responseTime_ms": 1884,
+      "assertions": [
+        {
+          "name": "Status 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Invalid question",
+      "status": 422,
+      "responseTime_ms": 2236,
+      "assertions": [
+        {
+          "name": "Status 422",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Public writes disabled",
+      "status": 403,
+      "responseTime_ms": 1745,
+      "assertions": [
+        {
+          "name": "Status 403",
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

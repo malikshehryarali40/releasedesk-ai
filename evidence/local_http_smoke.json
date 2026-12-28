@@ -1,0 +1,48 @@
+{
+  "health": {
+    "status": "ok",
+    "documents": 4,
+    "chunks": 16,
+    "api_key_set": false,
+    "mode": "extractive"
+  },
+  "documents": [
+    {
+      "title": "incident-policy",
+      "chunks": 4
+    },
+    {
+      "title": "release-policy",
+      "chunks": 4
+    },
+    {
+      "title": "security-policy",
+      "chunks": 4
+    },
+    {
+      "title": "support-policy",
+      "chunks": 4
+    }
+  ],
+  "ask": {
+    "question": "When should we roll back a release?",
+    "answer": "Roll back if the HTTP 5xx error rate exceeds 2% for five consecutive minutes or a critical customer workflow fails. The release owner informs the incident commander and records the rollback in the release ticket.",
+    "sources": [
+      {
+        "title": "release-policy",
+        "section": "Rollback conditions",
+        "text": "Roll back if the HTTP 5xx error rate exceeds 2% for five consecutive minutes or a critical customer workflow fails. The release owner informs the incident commander and records the rollback in the release ticket.",
+        "score": 0.5793
+      },
+      {
+        "title": "release-policy",
+        "section": "Pre-release checklist",
+        "text": "Before a production release, confirm passing unit and integration tests, a recent backup, a verified rollback plan, and a named release owner. Run a smoke test immediately after deployment.",
+        "score": 0.3578
+      }
+    ],
+    "mode": "extractive",
+    "status": "answered"
+  },
+  "http_checks": "Local live Uvicorn and separate HTTP frontend server responded. Cross-origin POST returned sources and CORS header. Swagger 200 and invalid body 422. Frontend HTML served; JS syntax checked separately, browser UI not yet verified."
+}

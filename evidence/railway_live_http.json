@@ -1,0 +1,141 @@
+{
+  "base_url": "https://releasedesk-ai-production.up.railway.app",
+  "methodology": "Direct HTTPS API checks, not Postman desktop.",
+  "results": [
+    {
+      "name": "Health",
+      "method": "GET",
+      "path": "/health",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true,
+      "milliseconds": 1895,
+      "response": {
+        "status": "ok",
+        "documents": 4,
+        "chunks": 16,
+        "api_key_set": false,
+        "mode": "extractive"
+      }
+    },
+    {
+      "name": "Documents",
+      "method": "GET",
+      "path": "/documents",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true,
+      "milliseconds": 1886,
+      "response": [
+        {
+          "title": "incident-policy",
+          "chunks": 4
+        },
+        {
+          "title": "release-policy",
+          "chunks": 4
+        },
+        {
+          "title": "security-policy",
+          "chunks": 4
+        },
+        {
+          "title": "support-policy",
+          "chunks": 4
+        }
+      ]
+    },
+    {
+      "name": "Rollback",
+      "method": "POST",
+      "path": "/ask",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true,
+      "milliseconds": 2510,
+      "response": {
+        "question": "When should we roll back a release?",
+        "answer": "Roll back if the HTTP 5xx error rate exceeds 2% for five consecutive minutes or a critical customer workflow fails. The release owner informs the incident commander and records the rollback in the release ticket.",
+        "sources": [
+          {
+            "title": "release-policy",
+            "section": "Rollback conditions",
+            "text": "Roll back if the HTTP 5xx error rate exceeds 2% for five consecutive minutes or a critical customer workflow fails. The release owner informs the incident commander and records the rollback in the release ticket.",
+            "score": 0.5793
+          },
+          {
+            "title": "release-policy",
+            "section": "Pre-release checklist",
+            "text": "Before a production release, confirm passing unit and integration tests, a recent backup, a verified rollback plan, and a named release owner. Run a smoke test immediately after deployment.",
+            "score": 0.3578
+          }
+        ],
+        "mode": "extractive",
+        "status": "answered"
+      }
+    },
+    {
+      "name": "Unsupported",
+      "method": "POST",
+      "path": "/ask",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true,
+      "milliseconds": 2027,
+      "response": {
+        "question": "What is the weather in Lahore?",
+        "answer": "I don't know based on the policy documents available. Ask the release owner or a responsible manager.",
+        "sources": [],
+        "mode": "extractive",
+        "status": "not_found"
+      }
+    },
+    {
+      "name": "Invalid input",
+      "method": "POST",
+      "path": "/ask",
+      "expected_status": 422,
+      "actual_status": 422,
+      "passed": true,
+      "milliseconds": 2314,
+      "response": {
+        "detail": [
+          {
+            "type": "string_too_short",
+            "loc": [
+              "body",
+              "question"
+            ],
+            "msg": "String should have at least 3 characters",
+            "input": "hi",
+            "ctx": {
+              "min_length": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Public writes disabled",
+      "method": "POST",
+      "path": "/documents",
+      "expected_status": 403,
+      "actual_status": 403,
+      "passed": true,
+      "milliseconds": 2292,
+      "response": {
+        "detail": "Document management is disabled for the public demo."
+      }
+    },
+    {
+      "name": "Swagger documentation",
+      "method": "GET",
+      "path": "/docs",
+      "expected_status": 200,
+      "actual_status": 200,
+      "passed": true,
+      "milliseconds": 2106,
+      "response": "Swagger HTML"
+    }
+  ]
+}

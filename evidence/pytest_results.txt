@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+cachedir: .pytest_cache
+rootdir: backend
+plugins: huggingface_hub-2.8.0, anyio-4.14.2
+collecting ... collected 24 items
+
+tests/test_api.py::test_health PASSED                                    [  4%]
+tests/test_api.py::test_home PASSED                                      [  8%]
+tests/test_api.py::test_documents PASSED                                 [ 12%]
+tests/test_api.py::test_grounded[When should we roll back a release?-Rollback conditions-2%] PASSED [ 16%]
+tests/test_api.py::test_grounded[What is the P1 acknowledgement time?-P1 incident response-15 minutes] PASSED [ 20%]
+tests/test_api.py::test_grounded[Where should we store API keys?-Secret handling-secret manager] PASSED [ 25%]
+tests/test_api.py::test_grounded[How do we handle scope changes?-Scope change requests-client approval] PASSED [ 29%]
+tests/test_api.py::test_grounded[What is the postmortem deadline?-Postmortem deadline-three business days] PASSED [ 33%]
+tests/test_api.py::test_abstain[What is the weather in Lahore?] PASSED   [ 37%]
+tests/test_api.py::test_abstain[Tell me the annual salary] PASSED        [ 41%]
+tests/test_api.py::test_abstain[What is the API key itself?] PASSED      [ 45%]
+tests/test_api.py::test_validation[body0] PASSED                         [ 50%]
+tests/test_api.py::test_validation[body1] PASSED                         [ 54%]
+tests/test_api.py::test_validation[body2] PASSED                         [ 58%]
+tests/test_api.py::test_validation[body3] PASSED                         [ 62%]
+tests/test_api.py::test_validation[body4] PASSED                         [ 66%]
+tests/test_api.py::test_validation[body5] PASSED                         [ 70%]
+tests/test_api.py::test_validation[body6] PASSED                         [ 75%]
+tests/test_api.py::test_validation[body7] PASSED                         [ 79%]
+tests/test_api.py::test_public_write_disabled PASSED                     [ 83%]
+tests/test_api.py::test_admin_roundtrip PASSED                           [ 87%]
+tests/test_api.py::test_upload PASSED                                    [ 91%]
+tests/test_api.py::test_provider_failure PASSED                          [ 95%]
+tests/test_api.py::test_cors PASSED                                      [100%]
+
+======================== 24 passed, 1 warning in 0.54s =========================
