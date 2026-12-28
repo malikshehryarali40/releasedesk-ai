@@ -1,0 +1,17 @@
+Draft — personalize with your own experience, real deployment links and actual screenshot before posting.
+
+Introducing ReleaseDesk AI, a small knowledge assistant for software-delivery teams. Finding the right release, incident or security policy during a busy deployment can take time. This prototype helps engineers search an indexed policy library and inspect the exact evidence behind an answer.
+
+The workflow splits Markdown documents into sections, fits TF-IDF vectors, ranks them using cosine similarity, and extracts a grounded answer. When evidence is weak, the system abstains instead of inventing a policy. Optional Gemini synthesis can be enabled on the backend.
+
+Tech stack: Python, FastAPI, Pydantic, HTML, CSS, JavaScript, pytest, Postman collection, Railway and Vercel (deployment target).
+
+Local tests: 24 automated tests passed; 23/24 authored benchmark questions matched the expected source or abstention. The corpus is fictional. The result is a small technical benchmark, not production accuracy.
+
+What I learned: [insert one honest observation from your own testing / deployment].
+Demo: [verified live frontend link]
+API: [verified Railway /docs link]
+Code: https://github.com/malikshehryarali40/releasedesk-ai
+
+Built during the AI Engineering Bootcamp at @atomcamp.
+#FastAPI #RAG #Python #AIEngineering #SoftwareEngineering
