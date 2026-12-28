@@ -1,0 +1,7 @@
+{
+  "cases": 24,
+  "passed": 23,
+  "accuracy": 0.9583,
+  "median_local_ms": 1.22,
+  "scope": "authored synthetic corpus; exact top-source match or correct abstention; local TestClient; no external AI calls"
+}
